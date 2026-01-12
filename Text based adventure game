@@ -1,0 +1,30 @@
+#include <stdio.h>
+int main() {
+    int choice;
+    printf("Welcome to the Cave Adventure!");
+    printf("You are standing at the entrance of a dark cave.");
+    printf("What do you want to do?");
+    printf("1. Enter the cave");
+    printf("2. Walk away");
+    printf("Enter your choice: ");
+    scanf("%d", &choice);
+ if (choice == 1) {
+    printf("You step into the cave. It is cold and dark");
+    printf("You see a light ahead.");
+    printf("1. Go towards the light");
+    printf("2. Turn back");
+    printf("Enter your choice: ");
+    scanf("%d", &choice);
+ if (choice == 1) {
+    printf("You find a treasure chest. You win!");
+ } else {
+    printf("You rush back to the entrance and escape safely.")
+  }
+    } else if (choice == 2) {
+     printf("You decide it is too dangerous and go home. Game over.");
+    }
+ else {
+     printf("Invalid choice. The adventure ends.");
+    }
+    return 0;
+}
